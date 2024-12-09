@@ -60,7 +60,8 @@ Verification mechanisms that protect against double-spending or malicious bridgi
 * Gaming and NFTs: Enable NFT transfers between Ethereum and Polygon or integrate multi-chain gaming economies.
 * Enterprise Blockchain Solutions: Create supply chain applications that unify data and transactions across private and public blockchains.
 * Tokenised Asset Transfers: Seamlessly bridge tokenised real-world assets (e.g., stocks, real estate) across networks.
-* Why Developers Love BridgeChain
+
+**Why Developers Love BridgeChain**
 * Lightweight and Modular:Only integrate the features you need, reducing unnecessary bloat.
 
 **Open Source:**
